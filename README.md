@@ -4,11 +4,7 @@ Menú de terminal en C++ (C++23 + [RTXUI](https://github.com/ArthurSonzogni/RTXU
 
 *Es un orquestador: para encender algo necesita los proyectos de la sección [Instalación](#4-instalación) instalados y configurados.*
 
-![C++23](https://img.shields.io/badge/C%2B%2B-23-blue)  
-![CMake](https://img.shields.io/badge/CMake-3.24%2B-informational)  
-![Windows](https://img.shields.io/badge/Windows-10%2F11-lightgrey)  
-![Tests](https://img.shields.io/badge/tests-2%2F2-brightgreen)  
-![License](https://img.shields.io/badge/license-MIT-green)
+![C++23](https://img.shields.io/badge/C%2B%2B-23-blue) ![CMake](https://img.shields.io/badge/CMake-3.24%2B-informational) ![Windows](https://img.shields.io/badge/Windows-10%2F11-lightgrey) ![Tests](https://img.shields.io/badge/tests-2%2F2-brightgreen) ![License](https://img.shields.io/badge/license-MIT-green)
 
 ```
  🎮 SPRITER TOOLS                                   Ollama 🟢   ⚡ Motor: ninguno
