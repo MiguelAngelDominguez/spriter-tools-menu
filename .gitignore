@@ -1,0 +1,7 @@
+build/
+*.exe
+*.bak
+pids/
+logs/
+config/servicios.json
+PLAN-MENU.md
