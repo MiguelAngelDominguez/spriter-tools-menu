@@ -1,0 +1,60 @@
+{
+  "servicios": [
+    {
+      "id": "sprites",
+      "nombre": "sprite-sheet-generator",
+      "tipo": "web",
+      "ruta": "C:/ruta/a/sprite-sheet-generator",
+      "comando": "node",
+      "argumentos": ["server.js"],
+      "puerto": 5173,
+      "health": "http://127.0.0.1:5173/",
+      "abrir_en": "http://127.0.0.1:5173",
+      "timeout_arranque_s": 60
+    },
+    {
+      "id": "a1111",
+      "nombre": "A1111 (difusión)",
+      "tipo": "motor",
+      "ruta": "C:/ruta/a/stable-diffusion-webui",
+      "comando": "cmd",
+      "argumentos": ["/c", "webui-user.bat"],
+      "puerto": 7860,
+      "health": "http://127.0.0.1:7860/sdapi/v1/options",
+      "abrir_en": "http://127.0.0.1:7860",
+      "timeout_arranque_s": 900
+    },
+    {
+      "id": "assetsmaker",
+      "nombre": "AssetsMaker",
+      "tipo": "motor",
+      "ruta": "C:/ruta/a/AssetsMaker/ComfyUI",
+      "comando": "C:/ruta/a/AssetsMaker/venv/Scripts/python.exe",
+      "argumentos": ["main.py", "--port", "8188", "--lowvram", "--preview-method", "auto"],
+      "puerto": 8188,
+      "health": "http://127.0.0.1:8188/system_stats",
+      "abrir_en": "http://127.0.0.1:8188",
+      "timeout_arranque_s": 180
+    },
+    {
+      "id": "comfy_pixel",
+      "nombre": "ComfyUI Pixel Art",
+      "tipo": "motor",
+      "ruta": "C:/ruta/a/ComfyUI_windows_portable",
+      "comando": "run_nvidia_gpu.bat",
+      "argumentos": ["--port", "8189"],
+      "puerto": 8189,
+      "health": "http://127.0.0.1:8189/system_stats",
+      "abrir_en": "http://127.0.0.1:8189",
+      "timeout_arranque_s": 180
+    },
+    {
+      "id": "ollama",
+      "nombre": "Ollama (LLM local)",
+      "tipo": "llm",
+      "puerto": 11434,
+      "health": "http://127.0.0.1:11434/api/tags",
+      "siempre_encendido": true
+    }
+  ]
+}
