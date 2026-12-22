@@ -409,11 +409,11 @@ flowchart LR
 
 | # | Proyecto | Para qué | Puerto |
 |---|---|---|---|
-| 1 | ComfyUI + comfyui-pixel-art-nodes | pixel art nativo | 8189 |
-| 2 | AssetsMaker | assets de juego | 8188 |
-| 3 | A1111 (stable-diffusion-webui) | difusión para sprites | 7860 |
-| 4 | Ollama + moondream | LLM local | 11434 |
-| 5 | sprite-sheet-generator | hojas de sprites | 5173 |
+| 1 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) + [comfyui-pixel-art-nodes](https://github.com/thalismind/comfyui-pixel-art-nodes) | pixel art nativo | 8189 |
+| 2 | [AssetsMaker](https://github.com/caioross/AssetsMaker) | assets de juego | 8188 |
+| 3 | [A1111 (stable-diffusion-webui)](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | difusión para sprites | 7860 |
+| 4 | [Ollama](https://github.com/ollama/ollama) + [moondream](https://huggingface.co/vikhyatk/moondream2) | LLM local | 11434 |
+| 5 | [sprite-sheet-generator](https://github.com/Aelof3/sprite-sheet-generator) | hojas de sprites | 5173 |
 
 #### 1) ComfyUI + comfyui-pixel-art-nodes (8189)
 
