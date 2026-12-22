@@ -53,3 +53,14 @@ add_custom_command(TARGET spriter-menu POST_BUILD
   COMMAND ${CMAKE_COMMAND} -E copy_if_different
           ${CMAKE_CURRENT_SOURCE_DIR}/AYUDA.md
           $<TARGET_FILE_DIR:spriter-menu>/AYUDA.md)
+
+# ---------- tests ----------
+enable_testing()
+
+add_executable(spriter-tests tests/test_modelo.cpp)
+target_link_libraries(spriter-tests PRIVATE spriter-core rtxui)
+add_test(NAME modelo COMMAND spriter-tests)
+
+add_executable(spriter-ui-tests tests/test_ui.cpp)
+target_link_libraries(spriter-ui-tests PRIVATE spriter-core rtxui)
+add_test(NAME ui_headless COMMAND spriter-ui-tests)
